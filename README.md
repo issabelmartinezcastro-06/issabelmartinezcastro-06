@@ -12,17 +12,14 @@ Trabajo de la idea a la web publicada: parto del problema del cliente, propongo,
 - **SEO y presencia local:** Google Business Profile, analítica y posicionamiento en tu zona.
 - **Web a medida:** Next.js, React y Tailwind CSS, con animación (GSAP y Motion), accesibilidad y puesta en marcha: dominio, páginas legales y donaciones.
 
-## Proyecto destacado
-### [IisaRAW](https://github.com/issabelmartinezcastro-06/IisaRAW)
-Aplicación de escritorio para Windows que revela y convierte fotos RAW de Canon, Nikon y Sony, partiendo del color y el brillo del JPG de la cámara.
-- Seis estilos con vista previa y ajuste manual de brillo, luces, sombras, color y nitidez.
-- Exporta para guardar, para redes o para imprimir, sin tocar los originales.
-- Instalador para Windows sin necesidad de tener Python.
+## Proyectos
 
-## Otros trabajos
-- **STL:** identidad, web y puesta en marcha digital de una fundación (dominio, páginas legales, donaciones con PayPal y SEO).
-- **Artedecó:** marca y web a medida.
-- Más casos en el [portfolio](https://isabelmartinezcastro.com).
+| Proyecto | Descripción | Stack | Ver |
+|---|---|---|---|
+| **IisaRAW** | Aplicación de escritorio para Windows que revela y convierte fotos RAW de Canon, Nikon y Sony, partiendo del color y el brillo del JPG de la cámara. Seis estilos, ajuste manual y exportación para guardar, redes o imprimir. | Python | [Repositorio](https://github.com/issabelmartinezcastro-06/IisaRAW) |
+| **STL** | Identidad, web y puesta en marcha digital de una fundación: dominio, páginas legales, donaciones con PayPal y SEO. | Next.js · React · Tailwind CSS · shadcn/ui · GSAP · Motion | [seminarioteologicolibre.org](https://seminarioteologicolibre.org/) |
+| **Artedecco** | Logotipo, web y redes para un negocio de pintura, decoración y acabados de El Ejido (Almería). Galería de trabajos, mapa de zonas y petición de presupuesto, pensada para el SEO local. | Next.js · React · Tailwind CSS · shadcn/ui · GSAP · Motion | [artedecco.com](https://artedecco.com) |
+| **Portfolio** | Mi trabajo en una sola página, con animación cuidada, SEO técnico y versión en español e inglés. | Next.js 16 · React 19 · Tailwind CSS 4 · GSAP | [Web](https://isabelmartinezcastro.com) · [Código](https://github.com/issabelmartinezcastro-06/Portfolio-iisacasstro) |
 
 ## Herramientas
 **Desarrollo:** Next.js · React · JavaScript · Tailwind CSS · shadcn/ui · GSAP · Motion · Astro · Python  
